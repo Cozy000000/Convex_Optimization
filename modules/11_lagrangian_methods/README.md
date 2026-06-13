@@ -1,5 +1,7 @@
 # 11 对偶上升、乘子法与 ADMM
 
+正文：[`textbook/11_lagrangian_methods.md`](../../textbook/11_lagrangian_methods.md)
+
 ## 学习目标
 
 掌握 dual ascent、method of multipliers、augmented Lagrangian 和 ADMM 的推导与适用结构。
@@ -22,4 +24,3 @@
 - [ ] 能由问题结构识别可分裂变量。
 - [ ] 能解释 primal/dual residual 的意义。
 - [ ] 能说明增广项为何不改变可行点上的目标值。
-
