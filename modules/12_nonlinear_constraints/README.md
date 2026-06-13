@@ -1,5 +1,7 @@
 # 12 一般非线性约束与 SQP
 
+正文：[`textbook/12_nonlinear_constraints.md`](../../textbook/12_nonlinear_constraints.md)
+
 ## 学习目标
 
 掌握 LICQ、MFCQ、二阶必要/充分条件、Lagrangian Hessian 和 sequential quadratic
@@ -23,4 +25,3 @@ programming。
 - [ ] 能说明活跃集与临界锥。
 - [ ] 能区分一阶必要、一阶充分与二阶充分条件。
 - [ ] 能解释 SQP 为什么需要全局化策略。
-

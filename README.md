@@ -8,6 +8,24 @@ Bertsekas 的《Convex Optimization Theory》和《Nonlinear Programming》
 
 > 几何与分析基础 -> 凸分析 -> 最优性与对偶 -> 数值算法 -> 约束优化 -> 综合建模
 
+## 先从哪里开始
+
+仓库中不同目录承担不同职责：
+
+- [`textbook/`](textbook/README.md) 是可顺序阅读的中文正文，从这里开始。
+- `modules/` 是每章任务单与验收清单，不是 textbook。
+- `exercises/` 和 `solutions/` 是习题、提示与精选题解。
+- `notebooks/` 用数值实验建立直觉。
+- `src/` 是算法实现，用来连接理论与程序。
+
+第一次使用时，只做以下事情：
+
+1. 阅读 `textbook/README.md` 和 `modules/01_foundations/README.md`。
+2. 学习 `textbook/01_foundations.md`，独立完成对应必做证明。
+3. 运行 `notebooks/01_finite_difference.ipynb`。
+4. 完成 `exercises/problem_sets.md` 的 01 部分。
+5. 按验收标准更新 `PROGRESS.md`，然后进入下一章。
+
 ## 如何学习
 
 采用“仓库决定学习顺序，教材提供严谨细节，习题检验理解，代码验证直觉”的方式。不要尝试
@@ -160,7 +178,8 @@ pip install -e ".[reference]"
 
 - `ROADMAP.md`：28 周学习路线。
 - `PROGRESS.md`：可勾选的学习进度与验收记录。
-- `modules/`：14 个理论模块。
+- `textbook/`：14 章中文自学正文。
+- `modules/`：14 个模块任务单与验收清单。
 - `exercises/`：按模块组织的练习。
 - `solutions/`：精选题解与证明提示。
 - `notebooks/`：可执行数值实验。

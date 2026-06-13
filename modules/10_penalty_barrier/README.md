@@ -1,5 +1,7 @@
 # 10 罚函数、障碍函数与内点思想
 
+正文：[`textbook/10_penalty_barrier.md`](../../textbook/10_penalty_barrier.md)
+
 ## 学习目标
 
 掌握 quadratic penalty、exact penalty、log barrier 和中心路径；理解可行性与病态性的权衡。
@@ -22,4 +24,3 @@
 - [ ] 能比较 penalty 与 barrier 对初始点的要求。
 - [ ] 能说明为何不能简单令参数等于极限值。
 - [ ] 能用 KKT 条件解释中心路径极限。
-

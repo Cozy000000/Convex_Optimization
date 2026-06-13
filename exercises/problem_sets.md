@@ -10,7 +10,7 @@
 ## 02 Analysis
 
 1. ★ 证明连续 coercive 函数在非空闭集上取得最小值。
-2. 推导 \(f(x)=\frac12\|Ax-b\|^2\) 的梯度和 Hessian。
+2. 推导 $f(x)=\frac12\|Ax-b\|^2$ 的梯度和 Hessian。
 
 ## 03 Convex Sets
 
@@ -20,11 +20,11 @@
 ## 04 Convex Functions
 
 1. ★ 证明可微函数的一阶凸性刻画。
-2. 求 \(f(x)=|x|\) 和 indicator function 的共轭。
+2. 求 $f(x)=|x|$ 和 indicator function 的共轭。
 
 ## 05 Optimality
 
-1. ★ 证明 \(0\in\partial f(x^*)+N_X(x^*)\) 对凸问题充分必要。
+1. ★ 证明 $0\in\partial f(x^*)+N_X(x^*)$ 对凸问题充分必要。
 2. 为 box 约束问题显式写出 KKT 条件。
 
 ## 06 Duality
